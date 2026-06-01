@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "filename": "01_Moroccan_Serwal_Baggy_Pants_Brown_Traditional.png",
+    "name": "Moroccan Serwal Baggy Pants Brown",
+    "description": "Brown loose-fit traditional Moroccan serwal pants",
+    "category": "Serwal Pants",
+    "color": "Brown",
+    "style": "Traditional",
+    "image": "/images/products/01_Moroccan_Serwal_Baggy_Pants_Brown_Traditional.png"
+  },
+  {
+    "id": 2,
+    "filename": "02_Moroccan_Serwal_Baggy_Pants_White_Traditional.png",
+    "name": "Moroccan Serwal Baggy Pants White",
+    "description": "White loose-fit traditional Moroccan serwal pants",
+    "category": "Serwal Pants",
+    "color": "White",
+    "style": "Traditional",
+    "image": "/images/products/02_Moroccan_Serwal_Baggy_Pants_White_Traditional.png"
+  },
+  {
+    "id": 3,
+    "filename": "03_Moroccan_Qandrissi_Serwel_Black_Pleated.png",
+    "name": "Moroccan Qandrissi Serwel Black",
+    "description": "Black pleated qandrissi serwel traditional pants",
+    "category": "Qandrissi Serwel",
+    "color": "Black",
+    "style": "Pleated",
+    "image": "/images/products/03_Moroccan_Qandrissi_Serwel_Black_Pleated.png"
+  }
+]
